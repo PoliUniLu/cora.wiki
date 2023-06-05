@@ -1,0 +1,7 @@
+CORA is a configurational method developed at the University of Lucerne, Switzerland. CORA is the latest branch of configurational comparative methods, currently the most used ones being [Qualitative Comparative Analysis (QCA)](https://en.wikipedia.org/wiki/Qualitative_Comparative_Analysis_(QCA)) and [Coincidence Analysis (CNA)](https://www.uib.no/en/cna/).
+
+The technical heart of CORA consists of algorithms that have originally been developed in electrical engineering for the analysis of multi-output switching circuits. These algorithms are adapted for purposes of configurational data analysis. The followings are key features of CORA:
+
+1. CORA is presently the only configurational method able to simultaneously explain individual conditions as well as complex conjunctions of conditions.
+2. CORA is presently the only configurational method able to mine data. The basic idea behind data mining is that any system that is found with a given number of inputs, must, _ceteris paribus_, also always be found in an analysis with only those inputs present in the system.
+3. CORA is presently the only configurational method to display the results of the optimization process as logic diagram - a special branch of [Circuit diagram](https://en.wikipedia.org/wiki/Circuit_diagram) - widely used in electrical engineering.
